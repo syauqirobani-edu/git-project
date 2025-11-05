@@ -1,2 +1,2 @@
 print("Greetings, Earth!")
-print("Hello, world!")
+print("Arrowheads, arrowheads, arrowheads, arrowheads.")
